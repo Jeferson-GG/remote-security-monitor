@@ -1,0 +1,6 @@
+# Logs gerados pelo monitor
+*.log
+
+# Arquivos temporários do Windows
+Thumbs.db
+desktop.ini
